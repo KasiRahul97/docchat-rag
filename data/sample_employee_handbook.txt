@@ -1,0 +1,78 @@
+NORTHWIND LABS - EMPLOYEE HANDBOOK (SAMPLE DOCUMENT)
+
+This is a fictional handbook included so you can test the RAG app immediately.
+Every fact in it is made up. Try asking questions about it, then try asking
+something it does NOT cover to see the app say "I don't know".
+
+
+1. WORKING HOURS
+
+Our core working hours are 10:00 to 16:00 local time, Monday to Friday. Outside
+core hours, employees may choose when they work, as long as they complete 37.5
+hours per week. Meetings should not be scheduled outside core hours unless
+everyone attending agrees.
+
+Remote work is allowed up to three days per week. Employees who want to work
+fully remote must get written approval from their manager and the People team.
+
+
+2. ANNUAL LEAVE
+
+Full-time employees receive 25 days of paid annual leave per calendar year, plus
+public holidays. Part-time employees receive leave in proportion to their hours.
+
+Leave requests must be submitted in the HR portal at least two weeks in advance
+for absences longer than three days. Up to five unused days can be carried over
+into the next year; any remaining unused days are lost on 31 March.
+
+After five years of service, employees receive two extra days of annual leave
+per year.
+
+
+3. SICK LEAVE
+
+If you are ill, tell your manager before 10:00 on the first day of absence.
+Employees receive up to 10 days of fully paid sick leave per year. A doctor's
+note is required for any absence longer than five consecutive working days.
+
+
+4. PARENTAL LEAVE
+
+Primary caregivers receive 20 weeks of fully paid parental leave. Secondary
+caregivers receive 6 weeks of fully paid parental leave. Parental leave can be
+taken at any point during the first 12 months after a child's birth or adoption.
+
+
+5. EXPENSES
+
+Business expenses must be submitted within 30 days through the expenses app, with
+a photo of the receipt. Meals during business travel are reimbursed up to 40 euros
+per day. Economy class must be used for flights under six hours; for longer
+flights, premium economy is allowed.
+
+Each employee has a yearly learning budget of 1,000 euros for courses, books and
+conferences. Learning expenses above 300 euros need manager approval first.
+
+
+6. EQUIPMENT AND IT SECURITY
+
+New employees receive a laptop on their first day. Laptops are replaced every
+three years. Employees must use the company password manager and enable two-factor
+authentication on all work accounts.
+
+Never share your password with anyone, including the IT team. Report lost or
+stolen devices to it-security@northwind.example within one hour.
+
+
+7. PERFORMANCE REVIEWS
+
+Performance reviews happen twice a year, in June and December. Each review
+includes a self-assessment, feedback from two peers, and a conversation with your
+manager. Salary reviews take place once a year, in January.
+
+
+8. LEAVING THE COMPANY
+
+The notice period is one month during the probation period (the first six months)
+and three months after probation. Unused annual leave is paid out in the final
+salary.

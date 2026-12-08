@@ -1,0 +1,31 @@
+# =============================================================================
+# requirements.txt — every Python package this project needs, with EXACT versions
+# ("pinning") so the project behaves the same on every machine.
+#
+# Install with:   pip install -r requirements.txt
+# Needs Python 3.10 or newer. Use the standard python.org Python, NOT Anaconda
+# (Anaconda ships an old Windows C++ runtime that makes PyTorch and Chroma crash).
+# =============================================================================
+
+# --- LangChain: the framework that wires the RAG pipeline together -----------
+# Since LangChain 1.0, LangChain is split into small packages. You only install
+# the pieces you use:
+# (We deliberately do NOT use `langchain-community`: it was sunset in 2026.
+#  Our two tiny document loaders live in src/ingest.py instead.)
+langchain-core==1.9.2           # Core building blocks: Documents, prompts, the "|" chain syntax, retrievers
+langchain-text-splitters==1.1.3  # Text splitters that do the "chunking" step
+langchain-huggingface==1.2.2     # Free, local embedding models (sentence-transformers)
+langchain-chroma==1.1.0          # Connects LangChain to the Chroma vector database
+langchain-ollama==1.1.0          # Free, local LLMs via Ollama
+langchain-anthropic==1.7.5       # Claude models via API key (optional, paid)
+langchain-openai==1.6.7          # OpenAI chat + embedding models via API key (optional, paid)
+langchain-google-genai==4.5.4    # Google Gemini chat + embedding models via API key (has a free tier)
+
+# --- The libraries LangChain talks to ----------------------------------------
+chromadb==1.5.9                  # The vector database itself (runs locally, saves to a folder)
+sentence-transformers==6.1.0     # Runs the local embedding model (pulls in PyTorch, CPU is fine)
+pypdf==6.19.0                    # Reads text out of PDF files (used by our PDF loader)
+
+# --- App + utilities ----------------------------------------------------------
+streamlit==1.65.0                # Turns a Python script into a web chat UI
+python-dotenv==1.2.4             # Loads secrets (API keys) from the .env file
